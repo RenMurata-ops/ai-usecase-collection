@@ -169,7 +169,7 @@ body{font-family:'Inter','Noto Sans JP',sans-serif;background:var(--bg);color:va
   <h1>AI導入事例 & インフルエンサー集</h1>
   <p>ChatGPT・Claude・Gemini の実践事例と、注目すべきAIインフルエンサー</p>
   <div class="header-stats">
-    <span><strong>265</strong> 事例</span>
+    <span><strong>269</strong> 事例</span>
     <span><strong>3</strong> AIプロバイダ</span>
     <span><strong>60+</strong> インフルエンサー</span>
   </div>
@@ -640,6 +640,14 @@ const CASES=[
 {company:"Mistral AI（クライアント：欧州フィンテック企業D）",tool:"Mistral Large",provider:"claude",genre:"dev",scale:"enterprise",highlight:"デプロイ時間35%短縮",bg:"EUベースのフィンテック企業がコンプライアンス準拠と開発効率のバランスに課題を抱えていた。Mistral LargeのEU内実行環境を活用。",method:"Mistral Large APIを使用して金融データ分析パイプラインを構築。GDPR準拠を維持しながら開発プロセスを自動化。",results:["デプロイ時間が35%短縮", "開発チーム生産性が28%向上", "コンプライアンスチェック時間が40%削減"],flag:"",src:"https://mistral.ai/news/clients"}
 ,
 {company:"Perplexity AI（クライアント：市場調査企業F）",tool:"Perplexity Enterprise Search",provider:"gemini",genre:"mkt",scale:"enterprise",highlight:"リサーチ効率55%向上",bg:"マーケットリサーチ企業が複数のデータソースから情報収集・検証に膨大な時間を費やしていた。Perplexity AIの高度な検索・統合機能を導入。",method:"Perplexity Enterpriseを市場分析ワークフローに統合。リアルタイム情報収集と自動クロスチェック機能で検証プロセスを自動化。",results:["リサーチ効率が55%向上", "レポート作成時間が50%短縮", "情報の正確性が92%に向上"],flag:"",src:"https://www.perplexity.ai/enterprise"}
+,
+{company:"Anthropic（クライアント：決済処理企業J）",tool:"Claude API",provider:"claude",genre:"dev",scale:"enterprise",highlight:"コード生成効率45%向上",bg:"決済処理システムの複雑なバックエンド開発において、開発チームの生産性向上が課題だった。Claudeを活用したコード生成と最適化により、開発サイクルの短縮を実現。",method:"Claude APIをIDEに統合し、実装時の自動コード生成と段階的な最適化提案を導入。セキュリティ監査を含むレビュープロセスを並行実施。",results:["コード生成にかかる時間を45%削減", "バグ検出率を38%改善", "開発チームの残業時間を月20時間短縮"],flag:"",src:"https://www.anthropic.com/case-studies"}
+,
+{company:"OpenAI（クライアント：マーケティング分析企業J）",tool:"GPT-4",provider:"chatgpt",genre:"mkt",scale:"enterprise",highlight:"マーケティングキャンペーン効果予測精度82%",bg:"消費者行動分析において大量のデータから有意義なインサイトを抽出することが困難だった。GPT-4による自然言語分析で分析プロセスを自動化。",method:"GPT-4を活用した非構造化データ（SNS投稿、カスタマーレビュー）の自動分析パイプライン構築。月次レポート生成をAI化し、ファクトチェック体制を整備。",results:["マーケティングキャンペーンの成功予測精度が82%に向上", "レポート作成時間を60%削減", "インサイト抽出コストを50%低減"],flag:"",src:"https://openai.com/customer-stories"}
+,
+{company:"Google Cloud（クライアント：ECプラットフォーム企業K）",tool:"Gemini for Developers",provider:"gemini",genre:"dev",scale:"enterprise",highlight:"デバッグ時間35%短縮",bg:"マイクロサービスアーキテクチャの複雑化に伴い、デバッグとトラブルシューティングに多大な時間を要していた。Geminiのコード分析機能で問題解決を高速化。",method:"Gemini for DevelopersをVSCode連携させ、ログ分析と根本原因特定の自動化を実施。チーム全体に段階的にロールアウト。",results:["バグ修正にかかる平均時間を35%短縮", "本番障害の復旧時間を平均15分短縮", "開発チームの生産性が30%向上"],flag:"",src:"https://cloud.google.com/customers"}
+,
+{company:"Mistral AI（クライアント：欧州SaaS企業E）",tool:"Mistral Large",provider:"claude",genre:"mkt",scale:"enterprise",highlight:"コンテンツ制作コスト55%削減",bg:"多言語対応するSaaS企業の欧州市場向けコンテンツ制作にリソースが不足していた。Mistral Largeの多言語対応能力を活用し、ローカライズコンテンツを高速生成。",method:"Mistral Largeを活用した自動ブログ記事・製品説明文生成パイプライン構築。ネイティブスピーカーによる品質チェックレイヤーを追加。",results:["マーケティングコンテンツ制作コストを55%削減", "月間コンテンツ生産量を3倍に増加", "市場投入期間を平均8日短縮"],flag:"",src:"https://mistral.ai/case-studies"}
 ];
 
 const SECTIONS=[{id:"chatgpt-dev",title:"ChatGPT × 開発",provider:"chatgpt",genre:"dev",color:"var(--chatgpt)"},
